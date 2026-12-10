@@ -6,7 +6,7 @@ is_post: true
 {% elsif page.no_image %}
 <img alt="{{ page.title }}" src="{{ site.baseurl}}/assets/images/default.jpg" class="img-responsive top-image">
 {% else %}
-<img alt="{{ page.title }}" src="{{ site.baseurl}}/assets/images/{{page.id}}/top.jpg" class="img-responsive top-image{% if page.photo %} photo-post-image{% endif %}">
+<img alt="{{ page.title }}" src="{{ site.baseurl}}/assets/images{{page.id}}/top.jpg" class="img-responsive top-image{% if page.photo %} photo-post-image{% endif %}">
 {% endif %}
 
 <h1 class="post-title{% if page.photo %} photo-title{% endif %}">{{page.title | markdownify | remove: '<p>' | remove: '</p>'}}</h1>
@@ -27,8 +27,8 @@ is_post: true
   </p>
   {% endif %}
   {% if page.photo %}
-  <a class="photo-zoom photo-stage" href="{{ site.baseurl }}/assets/images/{{page.id}}/top.jpg">
-    <img alt="{{ page.title | strip_html }}" src="{{ site.baseurl }}/assets/images/{{page.id}}/top.jpg" class="img-responsive photo-post-image">
+  <a class="photo-zoom photo-stage" href="{{ site.baseurl }}/assets/images{{page.id}}/top.jpg">
+    <img alt="{{ page.title | strip_html }}" src="{{ site.baseurl }}/assets/images{{page.id}}/top.jpg" class="img-responsive photo-post-image">
   </a>
   {% else %}<hr />{% endif %}
 
@@ -46,13 +46,13 @@ is_post: true
     <nav class="photo-nav">
       <div class="photo-nav-side">
         {% if newer %}
-        <a href="{{ newer.url | prepend: site.baseurl }}"><img alt="" src="{{ site.baseurl }}/assets/images/{{ newer.id }}/thumb.jpg"><span>&larr; Newer</span></a>
+        <a href="{{ newer.url | prepend: site.baseurl }}"><img alt="" src="{{ site.baseurl }}/assets/images{{newer.id}}/thumb.jpg"><span>&larr; Newer</span></a>
         {% endif %}
       </div>
       <a class="photo-nav-all" href="{{ site.baseurl }}/photos/">All photos</a>
       <div class="photo-nav-side photo-nav-older">
         {% if older %}
-        <a href="{{ older.url | prepend: site.baseurl }}"><span>Older &rarr;</span><img alt="" src="{{ site.baseurl }}/assets/images/{{ older.id }}/thumb.jpg"></a>
+        <a href="{{ older.url | prepend: site.baseurl }}"><span>Older &rarr;</span><img alt="" src="{{ site.baseurl }}/assets/images{{older.id}}/thumb.jpg"></a>
         {% endif %}
       </div>
     </nav>
