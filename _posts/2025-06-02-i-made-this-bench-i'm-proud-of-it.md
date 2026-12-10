@@ -1,12 +1,12 @@
 ---
-title: I made this bench; I'm proud of it
+title: I made this bench
 date: 2025-06-02
 published: 2025-06-02
 tags: [woodworking, diy, craftsmanship]
 is_post: true
 ---
 
-I built a bench, and I'm proud of it! I modified a design that I had previously used for a coffee table and got the wood from a local lumbermill in my town. Check it out!
+I built a bench and I really like it! I modified a design that I had previously used for a coffee table and got the wood from a local lumbermill; I think the wood is from a local tree as well.
 
 <!--more-->
 

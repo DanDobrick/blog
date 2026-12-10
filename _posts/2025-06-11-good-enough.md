@@ -1,7 +1,7 @@
 ---
 title: Good Enough
 date: 2025-06-11
-published: 2025-06-25
+published: false
 tags: [woodworking, craftsmanship, reflection, diy]
 is_post: true
 ---
